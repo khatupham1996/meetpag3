@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/favicon-32x32.png"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Frontend Mentor | Meet landing page</title>
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav
+      class="d-flex flex-end justify-content-center flex-column align-items-center"
+    >
+      <div class="logo">
+        <img src="./assets/logo.svg" alt="meet logo" />
+      </div>
+    </nav>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <!-- desktop layout -->
+        <div
+          class="row d-none d-lg-flex justify-content-center align-items-center"
+        >
+          <div class="col-lg-4">
+            <img
+              src="./assets/desktop/image-hero-left.png"
+              alt=""
+              class="hero-left img-fluid"
+            />
+          </div>
+          <div class="col-lg-4">
+            <div class="hero-content text-center">
+              <h1 class="hero-title display-4 fw-bold mb-4">
+                Group Chat for Everyone
+              </h1>
+              <p class="hero-desc p-4">
+                Meet makes it easy to connect with others face-to-face virtually
+                and collaborate across any device.
+              </p>
+
+              <div
+                class="d-flex justify-content-center align-items-center gap-3"
+              >
+                <button
+                  class="btn btn-success text-white px-4 py-3 rounded-pill fw-bold"
+                >
+                  Dowload v1.3
+                </button>
+                <button
+                  class="btn text-white px-4 py-3 rounded-pill fw-bold"
+                  style="color: #ffffff; background: #855fb1"
+                >
+                  What is it?
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <img
+              src="./assets/desktop/image-hero-right.png"
+              alt=""
+              class="hero-right"
+            />
+          </div>
+        </div>
+        <!-- tablet -->
+        <div class="d-lg-none">
+          <div class="container">
+            <div class="row mb-4 justify-content-center">
+              <div class="col-6">
+                <img
+                  src="./assets/desktop/image-hero-left.png"
+                  alt=""
+                  class="img-fluid"
+                />
+              </div>
+              <div class="col-6">
+                <img
+                  src="./assets/desktop/image-hero-right.png"
+                  alt=""
+                  class="img-fluid"
+                />
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-12 text-center">
+                <h1 class="display-5 fw-bold mb-4">
+                  Group Chat<br />for Everyone
+                </h1>
+                <p class="text-muted fs-6 px-3 mb-4">
+                  Meet makes it easy to connect with others face-to-face
+                  virtually and collaborate across any device.
+                </p>
+                <div
+                  class="d-flex flex-column flex-sm-row justify-content-center align-items-center gap-3"
+                >
+                  <button
+                    class="btn btn-info text-white px-4 py-2 rounded-pill fw-bold"
+                  >
+                    Download v1.3
+                  </button>
+                  <button
+                    class="btn px-4 py-2 rounded-pill fw-bold text-white"
+                    style="background-color: #855fb1"
+                  >
+                    What is it?
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main -->
+    <main class="content">
+      <div class="container d-flex flex-column align-items-center p-5">
+        <div class="position-relative d-flex justify-content-center">
+          <div
+            class="border p-3 rounded-circle d-flex align-items-center justify-content-center number-badge"
+          >
+            01
+          </div>
+        </div>
+
+        <div class="row g-4 mb-5 justify-content-center mt-5">
+          <div class="col-6 col-md-3 col-lg-3">
+            <img
+              src="./assets/desktop/image-women-videochatting.jpg"
+              alt=""
+              class="content-img"
+            />
+          </div>
+          <div class="col-6 col-md-3 col-lg-3">
+            <img
+              src="./assets/desktop/image-woman-in-videocall.jpg"
+              alt=""
+              class="content-img"
+            />
+          </div>
+          <div class="col-6 col-md-3 col-lg-3">
+            <img
+              src="./assets/desktop/image-men-in-meeting.jpg"
+              alt=""
+              class="content-img"
+            />
+          </div>
+          <div class="col-6 col-md-3 col-lg-3">
+            <img
+              src="./assets/desktop/image-man-texting.jpg"
+              alt=""
+              class="content-img"
+            />
+          </div>
+        </div>
+        <div
+          class="row d-flex flex-column align-items-center justify-content-center mt-5"
+        >
+          <div class="col-lg-4">
+            <div class="text-md-center">
+              <p
+                class="content-title text-info fw-bold mb-2 fs-6 letter-spacing-1"
+              >
+                BUILT FOR MODERN USE
+              </p>
+              <h3 class="content-secondary fw-bold text-dark mb-4">
+                Smarter meetings, all in one place
+              </h3>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="text-md-center">
+              <p class="content-desc text-muted lh-lg fs-6">
+                Send messages, share files, show your screen, and record your
+                meetings — all in one workspace. Control who can join with
+                invite-only team access, data encryption, and data export.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- Footer -->
+    <footer class="footer">
+      <div
+        class="container position-relative justify-content-center align-items-center"
+      >
+        <div
+          class="row footer-number position-absolute top-0 start-50 translate-middle rounded-circle bg-light d-flex align-items-center justify-content-center number-badge z-2"
+        >
+          02
+        </div>
+        <div
+          class="row footer-cta d-flex justify-content-between align-items-start"
+        >
+          <div
+            class="col-lg-4 mb-4 mb-lg-0 text-lg-start text-md-center text-sm-center"
+          >
+            <h1 class="footer-title">Experience more together</h1>
+          </div>
+          <div
+            class="footer-message col-lg-4 mb-4 mb-lg-0 text-lg-start text-md-center"
+          >
+            Stay connected with reliable HD meetings and unlimited one-on-one
+            and group video sessions.
+          </div>
+
+          <div class="col-lg-2 text-center">
+            <button
+              class="btn btn-footer text-white px-4 py-3 rounded-pill fw-bold"
+            >
+              Download v1.3
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
